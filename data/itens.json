@@ -6783,6 +6783,18 @@
       "link": "https://hostinger.com.br",
       "tags": ["hospedagem", "domínio", "wordpress"],
       "adicionado": "2026-10-01"
+    },
+    {
+      "id": "kite",
+      "nome": "Kite (kite.new)",
+      "categoria": "design",
+      "subcategoria": "uidesign",
+      "preco": "freemium",
+      "descricao": "Ferramenta de design que seus agentes de IA e seu time compartilham: Claude, ChatGPT, Cursor e Codex conectam via MCP hospedado e desenham camadas editáveis no mesmo arquivo.",
+      "porque": "Peço telas a um agente (Claude/Cursor) e ajusto o resultado direto no canvas com o time em tempo real; exporta HTML/React/Tailwind e copia para o Figma. Plano gratuito. (Sou o fundador.)",
+      "link": "https://kite.new",
+      "tags": ["design", "ui", "protótipo", "mcp", "agentes"],
+      "adicionado": "2026-12-02"
     }
   ]
 }
